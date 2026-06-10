@@ -1,0 +1,6 @@
+{
+  "name": "個人專屬看盤室",
+  "description": "專為台灣投資人打造的個人看盤室，提供台股加權指數總覽、自選熱門股票（0050、2330等）即時報價、響應式當日走勢圖及即時市場狀態，具備精美專業的深色調金融儀表板。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
